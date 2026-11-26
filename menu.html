@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173b31" />
+    <meta name="description" content="The seasonal menu at Mahee's Ember Room, a wood-fired kitchen in Long Beach, California." />
+    <title>Menu — Mahee's Ember Room</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top" class="inner-page menu-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="transition-curtain" data-curtain></div>
+    <div class="menu-overlay" id="site-navigation" role="dialog" aria-modal="true" aria-labelledby="overlay-title" data-menu-overlay aria-hidden="true" inert>
+      <div class="menu-overlay-head"><a class="overlay-brand" id="overlay-title" href="index.html" data-transition>MAHEE'S EMBER ROOM</a><span>LONG BEACH, CA</span><button class="menu-close" data-menu-close aria-label="Close menu">Close <b>×</b></button></div>
+      <div class="menu-overlay-body"><div class="menu-preview"><img data-menu-preview src="assets/hero-dining.webp" alt="Mahee's Ember Room dining room" /></div><nav class="menu-links" aria-label="Main navigation">
+        <a data-menu-link data-preview="assets/hero-dining.webp" href="index.html" data-transition><span>01</span>Home<sup>01</sup></a>
+        <a data-menu-link data-preview="assets/charred-carrots.webp" href="menu.html" data-transition><span>02</span>Menu<sup>02</sup></a>
+        <a data-menu-link data-preview="assets/chef-at-hearth.webp" href="story.html" data-transition><span>03</span>Our story<sup>03</sup></a>
+        <a data-menu-link data-preview="assets/wood-roasted-chicken.webp" href="reserve.html" data-transition><span>04</span>Reservations<sup>04</sup></a>
+        <div class="overlay-socials"><a href="mailto:hello@maheesemberroom.com">Email us</a><span>DINNER WED — SUN · 5–10 PM</span></div>
+      </nav></div>
+      <div class="overlay-foot"><span>SEASONAL COOKING, WITH A LITTLE FIRE</span><span>45.5152° N / 122.6784° W</span></div>
+    </div>
+    <div class="site-shell" data-shell>
+      <header class="site-header"><a class="wordmark" href="index.html" data-transition>MAHEE'S EMBER ROOM</a><p class="header-location">LONG BEACH, CALIFORNIA <span>·</span> SEASONAL KITCHEN</p><button class="menu-trigger" data-menu-open aria-controls="site-navigation" aria-expanded="false"><span class="trigger-open">MENU</span><span class="trigger-close">CLOSE</span><b><i></i><i></i></b></button></header>
+      <main id="main-content">
+        <section class="page-hero menu-hero"><div class="page-hero-copy"><p class="eyebrow reveal">A SEASONAL AMERICAN KITCHEN</p><h1 class="display-heading reveal">Good things<br /><i>on the table.</i></h1><p class="body-large reveal">The menu moves with the market and the fire. Here’s a taste of what we’re cooking right now.</p></div><div class="page-hero-image reveal-zoom"><img src="assets/charred-carrots.webp" alt="Seasonal charred carrots with herbs" /></div><div class="page-hero-foot"><span>THE CURRENT MENU</span><span>PRICES IN USD · MENU CHANGES WITH THE SEASON</span></div></section>
+        <section class="menu-content section-pad" id="menu-content">
+          <div class="menu-toolbar"><p class="eyebrow">FRESH FROM THE KITCHEN</p><div><div class="menu-filters" role="group" aria-label="Filter menu categories"><button class="menu-filter is-active" data-filter="all" aria-pressed="true">Everything</button><button class="menu-filter" data-filter="small-plates" aria-pressed="false">Small plates</button><button class="menu-filter" data-filter="mains" aria-pressed="false">Mains</button><button class="menu-filter" data-filter="sweets" aria-pressed="false">Sweets</button><button class="menu-filter" data-filter="drinks" aria-pressed="false">Drinks</button></div><p class="sr-only" data-menu-announcement aria-live="polite">Showing all menu categories.</p></div></div>
+          <div class="menu-layout"><div class="menu-categories" data-menu-items></div><aside class="menu-aside"><img src="assets/brown-butter-gnocchi.webp" alt="Brown butter gnocchi with crisp sage" loading="lazy" /><p class="eyebrow">FROM OUR OPEN FIRE</p><h3>Simple things,<br /><i>done slowly.</i></h3><p>We source close, cook over embers, and make room for whatever the season brings through the door.</p><a class="text-link" href="story.html" data-transition>Our kitchen <span>↗</span></a><div class="menu-aside-note">Please let your server know about allergies or dietary needs. We’ll do our best to take care of you.</div></aside></div>
+          <p class="menu-footnote">A 20% hospitality charge is shared with our service team. Tax is added at checkout.</p>
+        </section>
+        <section class="menu-cta"><p class="eyebrow reveal">SAVE A PLACE FOR YOURSELF</p><h2 class="display-heading reveal">Dinner is better<br /><i>around a table.</i></h2><a class="button button-dark reveal" href="reserve.html" data-transition>Reserve a table <span>↗</span></a></section>
+      </main>
+      <footer class="site-footer"><div class="footer-top"><a class="footer-brand" href="index.html" data-transition>MAHEE'S<br />EMBER ROOM</a><div class="footer-meta"><div><span>FIND US</span><p>Boulevard Street<br />Long Beach, California</p></div><div><span>JOIN US</span><p>Wednesday — Sunday<br />5:00 pm — 10:00 pm</p></div><div><span>SAY HELLO</span><p><a href="mailto:hello@maheesemberroom.com">hello@maheesemberroom.com</a><br />(562) 673-9874</p></div></div></div><div class="footer-bottom"><span>© 2026 MAHEE’S EMBER ROOM</span><a href="#top" data-back-top>BACK TO TOP ↑</a></div></footer>
+    </div>
+  </body>
+</html>

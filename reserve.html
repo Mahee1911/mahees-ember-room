@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173b31" />
+    <meta name="description" content="Request a table at Mahee's Ember Room in Long Beach, California." />
+    <title>Reservations — Mahee's Ember Room</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top" class="inner-page reserve-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="transition-curtain" data-curtain></div>
+    <div class="menu-overlay" id="site-navigation" role="dialog" aria-modal="true" aria-labelledby="overlay-title" data-menu-overlay aria-hidden="true" inert>
+      <div class="menu-overlay-head"><a class="overlay-brand" id="overlay-title" href="index.html" data-transition>MAHEE'S EMBER ROOM</a><span>LONG BEACH, CA</span><button class="menu-close" data-menu-close aria-label="Close menu">Close <b>×</b></button></div>
+      <div class="menu-overlay-body"><div class="menu-preview"><img data-menu-preview src="assets/hero-dining.webp" alt="Mahee's Ember Room dining room" /></div><nav class="menu-links" aria-label="Main navigation">
+        <a data-menu-link data-preview="assets/hero-dining.webp" href="index.html" data-transition><span>01</span>Home<sup>01</sup></a>
+        <a data-menu-link data-preview="assets/charred-carrots.webp" href="menu.html" data-transition><span>02</span>Menu<sup>02</sup></a>
+        <a data-menu-link data-preview="assets/chef-at-hearth.webp" href="story.html" data-transition><span>03</span>Our story<sup>03</sup></a>
+        <a data-menu-link data-preview="assets/wood-roasted-chicken.webp" href="reserve.html" data-transition><span>04</span>Reservations<sup>04</sup></a>
+        <div class="overlay-socials"><a href="mailto:hello@maheesemberroom.com">Email us</a><span>DINNER WED — SUN · 5–10 PM</span></div>
+      </nav></div>
+      <div class="overlay-foot"><span>SEASONAL COOKING, WITH A LITTLE FIRE</span><span>45.5152° N / 122.6784° W</span></div>
+    </div>
+    <div class="site-shell" data-shell>
+      <header class="site-header"><a class="wordmark" href="index.html" data-transition>MAHEE'S EMBER ROOM</a><p class="header-location">LONG BEACH, CALIFORNIA <span>·</span> SEASONAL KITCHEN</p><button class="menu-trigger" data-menu-open aria-controls="site-navigation" aria-expanded="false"><span class="trigger-open">MENU</span><span class="trigger-close">CLOSE</span><b><i></i><i></i></b></button></header>
+      <main id="main-content">
+        <section class="page-hero reserve-hero"><div class="page-hero-copy"><p class="eyebrow reveal">A TABLE IS BETTER SHARED</p><h1 class="display-heading reveal">Make an<br /><i>evening of it.</i></h1><p class="body-large reveal">Pick a day, bring your people, and we’ll take care of the rest.</p></div><div class="page-hero-image reveal-zoom"><img src="assets/wood-roasted-chicken.webp" alt="Wood-roasted chicken ready for the table" /></div><div class="page-hero-foot"><span>RESERVATIONS</span><span>DINNER WEDNESDAY — SUNDAY</span></div></section>
+        <section class="reservation-section section-pad"><div class="reservation-intro"><p class="eyebrow reveal">SAVE YOUR SPOT</p><h2 class="display-heading reveal">We’ll keep<br /><i>a chair warm.</i></h2><div class="reservation-note reveal"><span>WALK-INS WELCOME</span><p>We save a few seats at the bar for whoever stops by. For parties of 7 or more, email us and we’ll make a plan.</p></div></div>
+          <form class="reservation-form reveal" data-reservation-form>
+            <div class="form-heading"><span>TABLE REQUEST</span><span>01 — 04</span></div>
+            <label for="guest-name">Your name<input id="guest-name" name="name" type="text" placeholder="First and last name" autocomplete="name" required /></label>
+            <label for="guest-email">Email address<input id="guest-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required /></label>
+            <div class="form-row"><label for="guest-date">Date<input id="guest-date" name="date" type="date" required /></label><label for="guest-party">Guests<select id="guest-party" name="guests" required><option value="2">2 guests</option><option value="1">1 guest</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option></select></label></div>
+            <label for="guest-time">Preferred time<select id="guest-time" name="time" required><option value="">Choose a time</option><option>5:00 pm</option><option>5:30 pm</option><option>6:00 pm</option><option>6:30 pm</option><option>7:00 pm</option><option>7:30 pm</option><option>8:00 pm</option><option>8:30 pm</option></select></label>
+            <label for="guest-note">Anything we should know? <span class="optional">OPTIONAL</span><textarea id="guest-note" name="note" rows="3" placeholder="Allergies, celebrations, or a little note"></textarea></label>
+            <p class="form-feedback" data-form-feedback role="alert" aria-live="assertive" hidden></p>
+            <button class="button button-dark form-submit" type="submit">Request this table <span>↗</span></button>
+            <div class="form-success" data-form-success role="status" aria-live="polite" aria-hidden="true" tabindex="-1"><span>THANK YOU</span><h3>Your table request<br /><i>is ready.</i></h3><p>This is a demo confirmation. No reservation has been sent.</p><button type="button" data-form-reset>Make another request</button></div>
+          </form>
+        </section>
+        <section class="visit-grid"><div class="visit-copy"><p class="eyebrow reveal">WHEN YOU’RE HERE</p><h2 class="display-heading reveal">Come in.<br /><i>Settle down.</i></h2><div class="visit-detail reveal"><span>HOURS</span><p>Wednesday – Thursday<br />5:00 pm – 9:00 pm<br /><br />Friday – Sunday<br />5:00 pm – 10:00 pm<br /><br />Monday – Tuesday<br />Taking a little rest</p></div><div class="visit-detail reveal"><span>FIND US</span><p>Boulevard Street<br />Long Beach, California<br />(562) 673-9874</p></div></div><div class="visit-image reveal-zoom"><img src="assets/hero-dining.webp" alt="Mahee's Ember Room dining room at dusk" loading="lazy" /><span>BOULEVARD STREET</span></div></section>
+      </main>
+      <footer class="site-footer"><div class="footer-top"><a class="footer-brand" href="index.html" data-transition>MAHEE'S<br />EMBER ROOM</a><div class="footer-meta"><div><span>FIND US</span><p>Boulevard Street<br />Long Beach, California</p></div><div><span>JOIN US</span><p>Wednesday — Sunday<br />5:00 pm — 10:00 pm</p></div><div><span>SAY HELLO</span><p><a href="mailto:hello@maheesemberroom.com">hello@maheesemberroom.com</a><br />(562) 673-9874</p></div></div></div><div class="footer-bottom"><span>© 2026 MAHEE’S EMBER ROOM</span><a href="#top" data-back-top>BACK TO TOP ↑</a></div></footer>
+    </div>
+  </body>
+</html>
